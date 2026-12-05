@@ -1,11 +1,11 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:334155&height=180&section=header&text=YOUR%20NAME&fontSize=40&fontColor=ffffff&fontAlignY=40&desc=Machine%20Learning%20%7C%20Data%20Structures%20and%20Algorithms&descAlignY=62&descSize=16" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:334155&height=180&section=header&text=lakshay sarda&fontSize=40&fontColor=ffffff&fontAlignY=40&desc=Machine%20Learning%20%7C%20Data%20Structures%20and%20Algorithms&descAlignY=62&descSize=16" width="100%" alt="header"/>
 
 <div align="center">
 
 **Third-year B.Tech student, National Institute of Technology Warangal**
 
 ![NIT Warangal](https://img.shields.io/badge/NIT%20Warangal-3rd%20Year-1e293b?style=flat-square)
-![Branch](https://img.shields.io/badge/B.Tech-YOUR%20BRANCH-1e293b?style=flat-square)
+![Branch](https://img.shields.io/badge/B.Tech-biotechnology-1e293b?style=flat-square)
 ![Focus](https://img.shields.io/badge/Focus-Machine%20Learning%20%7C%20DSA-1e293b?style=flat-square)
 ![Profile views](https://komarev.com/ghpvc/?username=YOUR-USERNAME&color=1e293b&style=flat-square&label=Profile+views)
 
