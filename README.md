@@ -46,7 +46,7 @@ The first version predicted delivery time on 1,200 synthetic shipments, comparin
 
 ## Currently Studying: House Price Prediction Pipeline
 
-**[Original repository by AdilShamim8](https://github.com/AdilShamim8/Prices_Predictor_System)**
+**[My copy](https://github.com/lakshaysarda/Prices_Predictor_System)** &nbsp;|&nbsp; **[Original repository](https://github.com/AdilShamim8/Prices_Predictor_System)**
 
 An open-source MLOps pipeline for house price prediction on the Ames Housing dataset, using Linear Regression, ZenML, MLflow and Streamlit. I am studying its design patterns, experiment tracking and model serving. The project is not my own work.
 
