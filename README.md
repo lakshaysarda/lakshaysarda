@@ -10,7 +10,7 @@
 
 ## About
 
-Third-year undergraduate at NIT Warangal, building skills in machine learning and data structures and algorithms in preparation for placements.
+Third-year undergraduate at NIT Warangal, building skills in machine learning and data structures and algorithms in preparation for placements. I have solved 300+ DSA problems across LeetCode and GeeksforGeeks.
 
 Coming from a biotechnology background, I bring an experimental mindset to data work: controlled comparisons, reproducibility, and honest reporting of what a result does and does not show.
 
@@ -18,9 +18,11 @@ I am seeking internship and placement opportunities in data science, machine lea
 
 ---
 
-## Featured Project
+## Featured Project: Logistics Delivery Prediction (v1 → v2)
 
-**[Logistics Delivery Time and Late-Risk Predictor](https://github.com/YOUR-USERNAME/YOUR-PROJECT-REPO)** &nbsp;|&nbsp; **[Live Demo](https://YOUR-APP.streamlit.app)**
+### v2: Delivery Time and Late-Risk Predictor
+
+**[Code](https://github.com/lakshaysarda/logistics-predictive-optimization)** &nbsp;|&nbsp; **[Live Demo](https://logistics-predictive-optimization-9bew3dlekt2phjdmumrfg6.streamlit.app/)**
 
 An end-to-end machine learning pipeline that predicts shipment delivery time and the probability of a late delivery using only information available at dispatch, then recommends actions based on what is driving the risk.
 
@@ -28,11 +30,25 @@ An end-to-end machine learning pipeline that predicts shipment delivery time and
 |---|---|
 | **Approach** | Five regression models compared with 5-fold cross-validation inside a leakage-safe scikit-learn Pipeline |
 | **Result** | Gradient Boosting: 14.3 minutes test MAE (R-squared 0.96) on 10,000 synthetic shipments |
-| **Leakage analysis** | Post-trip features inflated scores by about 27% but are unavailable at dispatch, so they were excluded |
+| **Leakage analysis** | Post-trip features made the error look about 27% lower but are unavailable at dispatch, so they were excluded |
 | **Risk model** | On held-out data, the high-risk tier was late 73% of the time, against 17% overall |
 | **Engineering** | Streamlit application, 16 unit tests, GitHub Actions continuous integration |
 
-*The project uses synthetic data. It demonstrates the method and does not claim real-world accuracy.*
+### v1: The Baseline
+
+**[Code](https://github.com/lakshaysarda/logistics-predictive-optimization-v1)**
+
+The first version predicted delivery time on 1,200 synthetic shipments, comparing Linear Regression, Decision Tree and Random Forest, with high-risk route flagging and recommendations. Its limitations (post-trip features and model selection on the test set) shaped the v2 rebuild.
+
+*Both versions use synthetic data. They demonstrate the method and do not claim real-world accuracy.*
+
+---
+
+## Currently Studying: House Price Prediction Pipeline
+
+**[Original repository by AdilShamim8](https://github.com/AdilShamim8/Prices_Predictor_System)**
+
+An open-source MLOps pipeline for house price prediction on the Ames Housing dataset, using Linear Regression, ZenML, MLflow and Streamlit. I am studying its design patterns, experiment tracking and model serving. The project is not my own work.
 
 ---
 
@@ -40,9 +56,9 @@ An end-to-end machine learning pipeline that predicts shipment delivery time and
 
 | | |
 |---|---|
-| **Languages** | Python, C++ |
-| **Machine Learning** | scikit-learn, NumPy, pandas, Matplotlib |
-| **Tools** | Git, GitHub Actions, Streamlit |
+| **Languages** | Python, C++, SQL |
+| **Machine Learning** | scikit-learn, NumPy, pandas, Matplotlib, Seaborn |
+| **Tools** | Git, GitHub Actions, Streamlit, pytest, Kaggle |
 
 ---
 
@@ -56,4 +72,4 @@ An end-to-end machine learning pipeline that predicts shipment delivery time and
 
 ## Contact
 
-**LinkedIn:** [linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/YOUR-LINKEDIN) &nbsp;|&nbsp; **Email:** [YOUR-EMAIL@example.com](mailto:YOUR-EMAIL@example.com)
+**LinkedIn:** [linkedin.com/in/lakshaysarda](https://www.linkedin.com/in/lakshaysarda/) &nbsp;|&nbsp; **Email:** [lakshaysarda@gmail.com](mailto:lakshaysarda@gmail.com)
